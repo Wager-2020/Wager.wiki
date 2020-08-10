@@ -4,7 +4,7 @@
 ## ​MVP1 Categories & Wagers
 *Wagers belong to certain categories
 
-*User can create a wager;
+*[Furture MVP]: User can create a wager;
 
 *Unlogged in user can view index of wagers and details of wagers;
 
