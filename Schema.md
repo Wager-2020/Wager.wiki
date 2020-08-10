@@ -12,6 +12,7 @@
 *has_many: wagers;
 *has_many: karmas;
 *has_many: groups;
+*has_many: messages;
 
 ## `wagers` 
 | Column name   |      Data type      |  Details |
@@ -38,11 +39,13 @@
 |:----------|:-------------|:------|
 | `id` |  integer | not null, primary key |
 | `user_id` | integer | |
+| `group_id` |  integer | |
 | `total_points` | integer |  |
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
 
 *belongs_to: user;
+*belongs_to: group;
 
 ## `messages` 
 | Column name   |      Data type      |  Details |
@@ -50,8 +53,13 @@
 | `id` |  integer | not null, primary key |
 | `body` |  string | not null |
 | `author_id` |  integer | not null |
+| `group_id` |  integer | |
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
+
+*belongs_to: user;
+*belongs_to: group;
+
 
 
 
