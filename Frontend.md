@@ -25,10 +25,10 @@ Path: `users/userId`
 Path: `users/userId/wagers`
 * wagerShow
 
-Path: `/leaderboard`
+Path: `users/userId/statistics`
 * userShow
 
-Path: `users/userId/statistics`
+Path: `/leaderboard`
 * userShow
 
 Path: `/messages`
