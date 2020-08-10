@@ -2,9 +2,11 @@
 {
   entities: {
     users: {
-      id,
-      handle,
-      email
+      id: {
+        id,
+        handle,
+        email,
+      },...
     },
     messages: {
       id: {
@@ -23,6 +25,7 @@
         wager_choices,
         karma_points,
         due_date,
+      },...
     },
     bets: {
       id: { 
