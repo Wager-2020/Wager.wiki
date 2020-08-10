@@ -2,39 +2,44 @@
 {
   entities: {
     users: {
-      id
+      id,
+      handle,
+      email
     },
-    posts: {
+    messages: {
       id: {
         id,
         author,
         body,
-        album,
-        photos
       },...
     },
-    comments: {
-      id,
-      author,
-      body,
-      album,
-      photos
+    wagers: {
+      id: {
+        id,
+        user_id,
+        group_id,
+        title,
+        description,
+        wager_choices,
+        karma_points,
+        due_date,
     },
-    likes: {
-      id,
-      likable_type,
-      likable_id,
+    bets: {
+      id: { 
+        id,
+        user_id,
+        wager_id,
+        amount_bet,
+      },...
     },
-    photos: {
-      id,
-      owner,
-      album
+    karmas: {
+      id: {
+        id,
+        user_id,
+        group_id,
+        total_points,
+      },...
     },
-    albums: {
-      id,
-      owner,
-      photos
-    }
   },
   ui: {
     loading
