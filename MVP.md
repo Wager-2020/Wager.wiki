@@ -28,5 +28,6 @@
 
 *[Bonus] Leadboard
 
-## MVP4 Messages
-*Chat Integration with emojis and canned taunts/responses 
+## MVP4 Forum
+* User can post on overall Forums to discuss wagers
+[Future MVP] threading / hashtag etc.
