@@ -44,3 +44,14 @@
 
 *belongs_to: user;
 
+## `messages` 
+| Column name   |      Data type      |  Details |
+|:----------|:-------------|:------|
+| `id` |  integer | not null, primary key |
+| `body` |  string | not null |
+| `author_id` |  integer | not null |
+|`created_at`| datetime | not null|
+|`update_at`| datetime | not null|
+
+
+
