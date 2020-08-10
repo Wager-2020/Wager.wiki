@@ -2,36 +2,45 @@
 | Column name   |      Data type      |  Details |
 |:----------|:-------------|:------|
 | `id` |  integer | not null, primary key |
-| `user_name` |    string   |   not null, indexed |
+| `handle` |    string   |   not null, indexed |
+| `email` |    string   |   not null, indexed |
 | `password_digest` | string | not null|
 |`session_token` | string | not null, indexed, unique|
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
 
+*has_many: wagers;
 
-## `requests`
+*has_many: karmas;
+
+*has_many: groups;
+
+## `wagers` 
 | Column name   |      Data type      |  Details |
 |:----------|:-------------|:------|
 | `id` |  integer | not null, primary key |
-| `host_id` |  integer | not null |
-| `group_id` |  integer | not null |
-| `access_type` |  string | not null |
-
-## `groups` 
-| Column name   |      Data type      |  Details |
-|:----------|:-------------|:------|
-| `id` |  integer | not null, primary key |
-| `group_name` |    string   |   not null, indexed |
-| `total_karma` |  integer | not null |
-| `host_id` |  integer | not null |
+| `title` |    string   |   not null, indexed |
+| `description` |    string   |   not null |
+| `karma_points` |  integer | not null |
+| `user_id` | integer | not null |
+| `group_id` | integer |  |
+| `wager_choices | integer | not null |
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
+
+*belongs_to: user;
+
+*belongs_to: group;
 
 
 ## `karmas` 
 | Column name   |      Data type      |  Details |
 |:----------|:-------------|:------|
 | `id` |  integer | not null, primary key |
-| `group_name` |    string   |   not null, indexed |
+| `user_id` | integer | |
+| `total_points` | integer |  |
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
+
+*belongs_to: user;
+
