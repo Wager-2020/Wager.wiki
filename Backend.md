@@ -12,15 +12,16 @@
 
 ### wagers
 * `GET api/wagers` -get all the wagers 
-* `GET api/wagers/:id` - user can get for specific wagers by id 
-* `POST api/groupId/wagers` -create a wagers
-* `DELETE api/groupId/wagers/:id` -delete a wagers
-* `PATCH api/groupId/wagers/:id` -update a wagers
+* `GET api/wagers/:id` - user can get for specific wager by id 
+* `POST api/groupId/wagers` -create a wager
+* `POST api/wagers/wagerId` -place a wager
+* `DELETE api/groupId/wagers/:id` -delete a wager
+* `PATCH api/groupId/wagers/:id` -update a wager
 
 ### messages
 * `GET api/messages` -get all the messages 
 * `GET api/messages/:id` - user can get for specific messages by id 
-* `POST api/messages` -create a wagers
-* `DELETE api/messages/:id` -delete a wagers
-* `PATCH api/messages/:id` -update a wagers
+* `POST api/messages` -create a message
+* `DELETE api/messages/:id` -delete a message
+* `PATCH api/messages/:id` -update a message
 
