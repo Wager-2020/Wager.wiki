@@ -10,9 +10,7 @@
 |`update_at`| datetime | not null|
 
 *has_many: wagers;
-
 *has_many: karmas;
-
 *has_many: groups;
 
 ## `wagers` 
@@ -24,12 +22,14 @@
 | `karma_points` |  integer | not null |
 | `user_id` | integer | not null |
 | `group_id` | integer |  |
-| `wager_choices | integer | not null |
+| `due_date` | date |  |
+| `wager_choices` | integer | not null |
 |`created_at`| datetime | not null|
 |`update_at`| datetime | not null|
 
-*belongs_to: user;
+/revisit: 24 hour rolling status update?
 
+*belongs_to: user;
 *belongs_to: group;
 
 
