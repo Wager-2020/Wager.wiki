@@ -4,6 +4,7 @@
 ## API Endpoints
 ### users
 * `GET /api/users/:id` -fetch user info
+* `GET /api/users/:id/wagers` -fetch all wagers created/placed by user
 * `POST /api/users` -sign up
 
 ### session
@@ -14,7 +15,7 @@
 * `GET api/wagers` -get all the wagers 
 * `GET api/wagers/:id` - user can get for specific wager by id 
 * `POST api/groupId/wagers` -create a wager
-* `POST api/wagers/wagerId` -place a wager
+* `POST api/wagers/:id` -place a wager
 * `DELETE api/groupId/wagers/:id` -delete a wager
 * `PATCH api/groupId/wagers/:id` -update a wager
 
