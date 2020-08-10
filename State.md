@@ -1,3 +1,4 @@
+```
 {
   entities: {
     users: {
@@ -49,3 +50,4 @@
     current_user
   }
 }
+```
