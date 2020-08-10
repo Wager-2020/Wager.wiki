@@ -29,10 +29,18 @@
 |`update_at`| datetime | not null|
 
 /revisit: 24 hour rolling status update?
+/revisit: risk scores
 
 *belongs_to: user;
 *belongs_to: group;
 
+## `bets` 
+| Column name   |      Data type      |  Details |
+|:----------|:-------------|:------|
+| `id` |  integer | not null, primary key |
+| `user_id` | integer | |
+| `wager_id` | integer | |
+| `amount_bet` | integer | default to 100 to start with|
 
 ## `karmas` 
 | Column name   |      Data type      |  Details |
