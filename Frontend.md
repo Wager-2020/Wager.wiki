@@ -30,3 +30,6 @@ Path: `/leaderboard`
 
 Path: `users/userId/statistics`
 * userShow
+
+Path: `/messages`
+* messagesIndex
