@@ -1,5 +1,5 @@
 ### Winning statistics​ 
-* # of bets placed, # of bets won for all categories;
+* No. of bets placed, # of bets won for all categories;
 ### Lead board 
 * based on the karama balance by end of the week;
 ### Add private groups
