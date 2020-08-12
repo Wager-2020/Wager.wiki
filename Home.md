@@ -7,4 +7,5 @@ Welcome to the Wager wiki!
 * [Front-end Routes](https://github.com/Wager-2020/Wager/wiki/Frontend)
 * [Back-end Routes](https://github.com//Wager-2020/Wager/wiki/Backend)
 * [Check me out here]()
+* [Backlog](https://github.com//Wager-2020/Wager/wiki/Backlog)
 
