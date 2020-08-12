@@ -9,3 +9,6 @@
 ### Integrate with outside API 
 * sports, weather, politics, events
 ### User can trade karmas
+
+Additional: 
+<Please add all ideas here>
