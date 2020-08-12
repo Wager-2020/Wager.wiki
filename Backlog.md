@@ -7,7 +7,7 @@
 ### User can create a wager
 * user's wager needs to be approved by other group members
 ### Integrate with outside API 
-* sports, weather, politics, events
+* sports, weather, politics, TV Shows
 ### User can trade karmas
 
 Additional: 
