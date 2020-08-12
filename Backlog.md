@@ -11,4 +11,4 @@
 ### User can trade karmas
 
 Additional: 
-<Please add all ideas here>
+Please add all ideas here
