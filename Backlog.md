@@ -10,5 +10,16 @@
 * sports, weather, politics, TV Shows
 ### User can trade karmas
 
-Additional: 
-Please add all ideas here
+### OTHERS
+* host photos on AWS;
+
+###Aug 14 todo list
+* profile page: when user don't have any bets, hide charts;
+* profile page: add earnings to wager tiles;
+* leaderboard: adjust max width;
+* message: add placeholder text;
+* nav bar: add logo;
+* footer: add with correct styling;
+* domain: update with domain;
+* slider: fix sliding;
+* housekeeping before present: delete testing user / wager;
