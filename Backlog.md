@@ -13,7 +13,7 @@
 ### OTHERS
 * host photos on AWS;
 
-###Aug 14 todo list
+### Aug 14 todo list
 * profile page: when user don't have any bets, hide charts;
 * profile page: add earnings to wager tiles;
 * leaderboard: adjust max width;
