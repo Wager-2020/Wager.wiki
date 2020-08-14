@@ -9,10 +9,12 @@
 * host photos on AWS;
 
 ### Aug 14 todo list
-* profile page: when user don't have any bets, hide chart legend;
+* profile page: when user don't have any bets, hide charts;
 * profile page: add earnings to wager tiles;
-* message: add placeholder text;
-* nav bar: add logo;
+* [done]leaderboard: adjust max width;
+* [done]message: add placeholder text;
+* [done]nav bar: add logo;
 * footer: add with correct styling;
+* [done]domain: update with domain;
 * slider: fix sliding;
-* wager-show: adjust option height;
+* [done]housekeeping before present: delete testing user / wager;
