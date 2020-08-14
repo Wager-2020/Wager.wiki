@@ -14,7 +14,7 @@
 * host photos on AWS;
 
 ### Aug 14 todo list
-* profile page: when user don't have any bets, hide charts;
+* profile page: when user don't have any bets, hide chart legend;
 * profile page: add earnings to wager tiles;
 * leaderboard: adjust max width;
 * message: add placeholder text;
@@ -22,4 +22,7 @@
 * footer: add with correct styling;
 * domain: update with domain;
 * slider: fix sliding;
+* search: adjust height;
+* wager-show: adjust option height;
+* tab-title: change react app to leet wager;
 * housekeeping before present: delete testing user / wager;
