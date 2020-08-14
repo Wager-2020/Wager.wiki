@@ -16,5 +16,4 @@
 * nav bar: add logo;
 * footer: add with correct styling;
 * slider: fix sliding;
-* search: adjust height;
 * wager-show: adjust option height;
