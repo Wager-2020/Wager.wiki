@@ -11,7 +11,6 @@
 ### Aug 14 todo list
 * profile page: when user don't have any bets, hide chart legend;
 * profile page: add earnings to wager tiles;
-* leaderboard: adjust max width;
 * message: add placeholder text;
 * nav bar: add logo;
 * footer: add with correct styling;
